@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ClubTenis" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Colores principales — verde, no azul -->
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryDark">@color/green_dark</item>
+        <item name="colorAccent">@color/orange_accent</item>
+
+        <!-- Fondo blanco -->
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- TextInputLayout en verde -->
+        <item name="colorControlActivated">@color/green_primary</item>
+        <item name="colorControlHighlight">@color/green_primary</item>
+
+        <!-- Botones -->
+        <item name="materialButtonStyle">@style/Widget.ClubTenis.Button</item>
+
+        <!-- AlertDialog -->
+        <item name="alertDialogTheme">@style/Theme.ClubTenis.Dialog</item>
+    </style>
+
+    <style name="Widget.ClubTenis.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/green_primary</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Theme.ClubTenis.Dialog" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorAccent">@color/green_primary</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.ClubTenis.Button</item>
+    </style>
+</resources>

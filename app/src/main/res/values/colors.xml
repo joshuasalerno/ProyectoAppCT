@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+
+    <color name="background">#F5F5F5</color>
+    <color name="grey_light">#EEEEEE</color>
+    <color name="grey_medium">#CCCCCC</color>
+    <color name="grey_dark">#757575</color>
+    <color name="accent_orange">#FF9800</color>
+
+    <color name="color_mine">#9C27B0</color>
+    <color name="color_other">#F44336</color>
+
+    <!-- Colores principales del club -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_dark">#1B5E20</color>
+
+    <!-- Colores neutros -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#EEEEEE</color>
+    <color name="gray_medium">#CCCCCC</color>
+    <color name="gray_text">#757575</color>
+
+    <!-- Acento -->
+    <color name="orange_accent">#FF9800</color>
+
+    <!-- Estado de reservas -->
+    <color name="color_free">#4CAF50</color>
+    <color name="color_occupied">#F44336</color>
+    <color name="color_own">#9C27B0</color>
+
+    <!-- Material theming -->
+    <color name="colorPrimary">#2E7D32</color>
+    <color name="colorPrimaryDark">#1B5E20</color>
+    <color name="colorAccent">#FF9800</color>
+</resources>
